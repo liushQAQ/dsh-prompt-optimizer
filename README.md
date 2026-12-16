@@ -65,7 +65,9 @@ npm i github:liushQAQ/dsh-prompt-optimizer
 
 装完后确认 profile 的 `package.json` 中 `dsh.profile.bundles` 已包含 `dsh-prompt-optimizer`，然后重启 DSH Desktop 使插件注册生效。
 
-**环境要求**：Node.js >= 20、DSH >= 0.1.0、`@deepseek-ai/cordis` >= 4.0.0。
+**环境要求**：Node.js >= 20、DSH `^0.3.0-rc.3`（已实测 0.3.0-rc.3）、`@deepseek-ai/cordis` >= 4.0.0。
+
+> DSH 0.3 在步骤准备时固定思考强度，不能再从已弃用的 `agent/request` 事件修改。1.6.1 起改为在 `agent/inbox/claimed` 时通过 `agent.model.select()` 选择下一步的思考强度，并在提交前预取模型的 reasoning 能力。
 
 安装后无需额外配置即可使用：默认从 DSH 已配置的模型里挑选优化模型（免密免填）；如需指定第三方端点，见下方「配置说明」。
 

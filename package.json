@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-optimizer",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "DeepSeek Harness 提示词智能优化与思考强度动态自适应插件",
   "license": "MIT",
   "author": "liushQAQ",
@@ -13,6 +13,9 @@
     "url": "https://github.com/liushQAQ/dsh-prompt-optimizer/issues"
   },
   "type": "module",
+  "scripts": {
+    "test": "node test/compat.mjs"
+  },
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
@@ -54,8 +57,11 @@
     "react": "^18.2.0 || ^19.0.0",
     "@deepseek-ai/cordis": ">=4.0.0"
   },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.20.0"
+  },
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.1.0"
+    "dsh": "^0.3.0-rc.3"
   }
 }
